@@ -1,6 +1,6 @@
 # github-notes
 This will contain notes about:
-* Git, how to use it to undo mistakes while keeping certain changes. An advanced search history.
-* Github
-* Repo, repositories and how they function.
+* Git, a version control software
+* Github, a web service where you can use Git on an actual website
+* Repo, a repository, a sort of file that can carry files.
 * Commit
